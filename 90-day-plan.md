@@ -3,50 +3,89 @@
 ## 阶段一：听力重建（Day 1-30）
 
 ### Week 1（Day 1-7）：建立习惯
-| Day | 任务 | 完成 |
-|-----|------|------|
-| 1 | 安装 Language Reactor + Anki；收藏2个YouTube频道 | ⬜ |
-| 2 | 听力：Fireship视频 × 1；跟读1句 | ⬜ |
-| 3 | 听力：ByteByteGo视频 × 1；记录3个生词 | ⬜ |
-| 4 | 听力：Fireship视频 × 1；写作：描述今天的工作 | ⬜ |
-| 5 | 听力：技术视频 × 1；跟读3句 | ⬜ |
-| 6 | 读：英文技术博客1篇；总结要点 | ⬜ |
-| 7 | 休息或随意接触英语 | - |
+
+**英语视频池（第一周）**
+
+Fireship：
+- [How AI Models Are Trained](https://www.youtube.com/watch?v=OBebQ4tLXIM)
+- [Neural Networks Explained](https://www.youtube.com/watch?v=oJ7uOj2LRso)
+- [GitHub Copilot Explained](https://www.youtube.com/watch?v=pdGd7LNGHsk)
+- [The ChatGPT Architecture Explained](https://www.youtube.com/watch?v=bXh3vO6b3BQ)
+- [Docker in 100 Seconds](https://www.youtube.com/watch?v=Gjnup-PuquQ)
+
+ByteByteGo：
+- [System Design: How Netflix Built Its Architecture](https://www.youtube.com/watch?v=ps0uze_WWRI)
+- [API Design Principles - Google Style](https://www.youtube.com/watch?v=4pWX9KeBV9A)
+- [How Discord Stores Trillions of Messages](https://www.youtube.com/watch?v=3EMQxbx0MLs)
+
+|| Day | 任务 | 视频 |
+||-----|------|------|
+|| 1 | 安装 Language Reactor + Anki；收藏 Fireship + ByteByteGo 频道 | — |
+|| 2 | 听力 Fireship；跟读1句 | [How AI Models Are Trained](https://www.youtube.com/watch?v=OBebQ4tLXIM) |
+|| 3 | 听力 ByteByteGo；记录3个生词 | [What happens when you type a URL](https://www.youtube.com/watch?v=AlkDbnbv7dk) |
+|| 4 | 听力 Fireship；写作：描述今天的工作 | [Neural Networks Explained](https://www.youtube.com/watch?v=oJ7uOj2LRso) |
+|| 5 | 听力 Fireship；跟读3句 | [GitHub Copilot Explained](https://www.youtube.com/watch?v=pdGd7LNGHsk) |
+|| 6 | 读英文技术博客1篇；用英语写3句话总结 | — |
+|| 7 | 休息或随意接触英语 | — |
 
 ### Week 2（Day 8-14）
-| Day | 任务 | 完成 |
-|-----|------|------|
-| 8 | 听力：Fireship × 1；写作：描述一个bug解决过程 | ⬜ |
-| 9 | 听力：ByteByteGo × 1；跟读 | ⬜ |
-| 10 | 播客：Syntax EP × 1（不看字幕） | ⬜ |
-| 11 | 听力：技术视频 × 1；写作：项目介绍 | ⬜ |
-| 12 | 听力：视频 × 1；记录错误到日志 | ⬜ |
-| 13 | 读博客；周复盘：本周错误类型统计 | ⬜ |
-| 14 | 休息 | - |
+
+**英语视频池（第二周）**
+- [Why Python Is Slow](https://www.youtube.com/watch?v=7reebVkTtcM)
+- [Kubernetes in 100 Seconds](https://www.youtube.com/watch?v=TlHvYWVUZyc)
+- [Database Indexing Explained](https://www.youtube.com/watch?v=Hub45b-XM3E)
+- [WebAssembly Explained](https://www.youtube.com/watch?v=3uI1j1e7Z6U)
+- [Git Explained Simply](https://www.youtube.com/watch?v=70rHR3fDW6c)
+
+|| Day | 任务 | 视频 |
+||-----|------|------|
+|| 8 | 听力 Fireship；写作：描述 bug 解决过程 | Why Python Is Slow |
+|| 9 | 听力 Fireship；跟读一段（30秒×3遍） | Kubernetes in 100 Seconds |
+|| 10 | 听力 ByteByteGo；先盲听再开字幕 | Database Indexing Explained |
+|| 11 | 听力 Fireship；写作：项目介绍 | WebAssembly Explained |
+|| 12 | 听力 ByteByteGo；记录听不懂的地方到 error-log | Git Explained Simply |
+|| 13 | 读博客；周复盘：统计本周错误类型 | — |
+|| 14 | 休息 | — |
 
 ### Week 3（Day 15-21）
-| Day | 任务 | 完成 |
-|-----|------|------|
-| 15 | 听力：× 1；开始用英语描述工作进度 | ⬜ |
-| 16 | 听力：× 1；注意一词多义 | ⬜ |
-| 17 | 播客：× 1；记录听不懂的部分 | ⬜ |
-| 18 | 听力：× 1；练习会议常用表达 | ⬜ |
-| 19 | 听力：× 1；写作：技术方案对比 | ⬜ |
-| 20 | 读博客；对比中英文技术文档表达差异 | ⬜ |
-| 21 | 休息 | - |
 
-### Week 4（Day 22-30）*8天
-| Day | 任务 | 完成 |
-|-----|------|------|
-| 22 | 听力：× 1 | ⬜ |
-| 23 | 听力：× 1；镜子练习开口 | ⬜ |
-| 24 | 播客：× 1 | ⬜ |
-| 25 | 听力：× 1 | ⬜ |
-| 26 | 读博客；整理本周新词汇 | ⬜ |
-| 27 | 听力：× 1；跟读3句 | ⬜ |
-| 28 | 听力：× 1 | ⬜ |
-| 29 | 听力：× 1 | ⬜ |
-| 30 | **阶段一复盘**；统计数据；制定阶段二计划 | ⬜ |
+**英语视频池（第三周）**
+- [How HTTP Works](https://www.youtube.com/watch?v=0Orm4B6Q48g)
+- [How CSS Works](https://www.youtube.com/watch?v=cQndL8Ck4Jg)
+- [React in 100 Seconds](https://www.youtube.com/watch?v=Tn6-PIqc4UM)
+- [Machine Learning Explained](https://www.youtube.com/watch?v=JeG-E6FMVYc)
+- [REST API Explained](https://www.youtube.com/watch?v=LS2N1n6UQvA)
+
+|| Day | 任务 | 视频 |
+||-----|------|------|
+|| 15 | 听力 Fireship；开始用英语描述工作进度 | How HTTP Works |
+|| 16 | 听力 Fireship；注意一词多义 | How CSS Works |
+|| 17 | 听力 ByteByteGo；记录听不懂的部分 | React in 100 Seconds |
+|| 18 | 听力 Fireship；练习会议常用表达 | Machine Learning Explained |
+|| 19 | 听力 ByteByteGo；写作：技术方案对比 | REST API Explained |
+|| 20 | 读博客；对比中英文技术文档表达差异 | — |
+|| 21 | 休息 | — |
+
+### Week 4（Day 22-30）
+
+**英语视频池（第四周）**
+- [API vs SDK Explained](https://www.youtube.com/watch?v=9wy4c2eMlXg)
+- [Memory Management Explained](https://www.youtube.com/watch?v=0VUkzpz7BgE)
+- [Async/Await Explained](https://www.youtube.com/watch?v=vn3tm0quoqE)
+- [Authentication Explained](https://www.youtube.com/watch?v=ht5HGmK3W94)
+- [CI/CD Explained](https://www.youtube.com/watch?v=2hJ1r3ALW6A)
+
+|| Day | 任务 | 视频 |
+||-----|------|------|
+|| 22 | 听力 Fireship | API vs SDK Explained |
+|| 23 | 听力 Fireship；镜子练习开口 | Memory Management Explained |
+|| 24 | 播客 ByteByteGo | Async/Await Explained |
+|| 25 | 听力 Fireship | Authentication Explained |
+|| 26 | 读博客；整理本周新词汇 | — |
+|| 27 | 听力 Fireship；跟读3句 | CI/CD Explained |
+|| 28 | 听力 ByteByteGo | — |
+|| 29 | 听力 Fireship | — |
+|| 30 | **阶段一复盘**；统计数据；制定阶段二计划 | — |
 
 ---
 
